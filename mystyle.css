@@ -1,0 +1,12 @@
+/*Đây là nội dung file mystyle.css*/
+p {
+	background-color:green;
+}
+
+.loai2 {
+	background-color:pink;
+}
+
+#doan2 {
+	font-size: 25px;
+}

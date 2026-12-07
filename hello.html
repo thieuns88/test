@@ -1,0 +1,154 @@
+<html>
+	<head>
+		<title>My first website</title>
+	</head>	
+	<body bgcolor="#0066CC" text="white">
+		<h1>Xin chào, tôi là website <"ok"
+
+đầu tiên của bạn @@.</h1>
+		<!--Đây là một ghi chú, nội dung này sẽ không hiển thị trên trang web-->
+		<h1 align="center">Bảng màu</h1>
+		<h2 align="right">Đây là tiêu đề h2</h2>
+		<h3 align="left">Đây là tiêu đề h3</h3>
+		<h4 align="justify">Đây là tiêu đề h4</h4>
+		<h5>Đây là tiêu đề h5</h5>
+		<h6>Đây là tiêu đề h6</h6>
+		<p>
+			<font color="#FFFFCC"  size="15"  face="Arial"> Ví dụ font chữ </font>
+		</p>
+		<p> 
+			<img src="Tim-Berners-Lee.jpg" title="Tim Berners Lee" alt="Ảnh của Tim-Berners-Lee">
+		</p>
+		<p> 
+			<img src="Tim-Berners-Lee.jpg" width="50%" height="50%">
+		</p>
+		<p> 
+			<img src="https://review.siu.edu.vn/Upload/Siu44/nguoi-phat-minh-mang-toan-cau-2.jpg" width="250px" height="250px" alt="Ảnh của Tim-Berners-Lee">
+		</p>
+		<p>
+			Xem tiểu sử Tim Benners Lee 
+			<a href="https://vi.wikipedia.org/wiki/Tim_Berners-Lee" target="_blank">tại đây</a>
+		</p>
+		<p>
+			Chi tiết môn học liên hệ: <a href="mailto: thieuns@apd.edu.vn">Email thầy Thiệu</a>, 
+			<a href="tel:0987567379">Số điện thoại thầy Thiệu</a>
+		</p>
+		<p>
+			<img src="Tim-Berners-Lee.jpg" width="170px" height="120px" align="right">
+			Sir Timothy John "Tim" Berners-Lee (sinh ngày 8 tháng 6 năm 1955), còn được biết đến với tên gọi TimBL, là một nhà khoa học máy tính người Anh, được biết đến nhiều nhất với vai trò là người phát minh ra World Wide Web. Ông là người đã đưa ra đề nghị về một hệ thống quản lý thông tin vào tháng 3 năm 1989, và ông đã thực hiện việc giao tiếp thông tin thành công đầu tiên thông qua một giao thức truyền tải siêu văn bản (HTTP) giữa máy khách và máy chủ qua Internet vào khoảng giữa tháng 11 cùng năm.
+		</p>
+		<hr>
+		<h1>Thẻ tạo danh sách</h1>
+		<ul type="square">Danh sách không có thứ tự
+			<li>Phần tử 1</li>
+			<li>Phần tử 2</li>
+			<li>Phần tử 3</li>
+		</ul>
+		
+		<ol type="a" start="3">Danh sách có thứ tự
+			<li>Phần tử 1</li>
+			<li>Phần tử 2</li>
+			<li>Phần tử 3</li>
+			<li>Phần tử 4</li>
+			<li>Phần tử 5</li>
+		</ol>
+		
+		<hr>
+		<h1>Thẻ tạo bảng</h1>
+		<table border="1" width="400px" bgcolor="#610B5E">
+			<tr bgcolor="#5E610B">
+				<th>Họ tên</th>
+				<th>Điểm</th>
+				<th>Xếp loại</th>
+			</tr>
+			<tr>
+				<td>Lê Thanh Tuấn</td>
+				<td align="center">9.5</td>
+				<td align="center">Giỏi</td>
+			</tr>
+			<tr>
+				<td>Nguyễn Thị Nụ</td>
+				<td align="center">7.3</td>
+				<td align="center">Khá</td>
+			</tr>
+			<tr>
+				<td>Trần Văn Nam</td>
+				<td align="center">6.7</td>
+				<td align="center">Trung bình</td>
+			</tr>
+		</table>
+		<hr>
+		<h1>Thẻ khác</h1>
+		<MARQUEE direction="right" scrollamount="5"> HaNoi-DaNang-Hue-Tp HoChiMinh </MARQUEE>
+		<hr>
+		<h1>Thẻ tạo Form</h1>
+		<p>-----------</p>
+		<p>
+			<form>
+				<table>
+					<tr>
+						<td colspan="2">
+							<h2>Đăng nhập tài khoản</h2>
+						</td>
+					</tr>
+					<tr>
+						<td width="120px">Tên đăng nhập</td>
+						<td><input type="text" name="username"></td>
+					</tr>
+					<tr>
+						<td width="120px">Mật khẩu</td>
+						<td><input type="password" name="password"></td>
+					</tr>
+					<tr>
+						<td colspan="2" align="center">
+							<input type="checkbox" name="remember" value="ghinho" checked>
+							Lưu thông tin đăng nhập
+						</td>
+					</tr>
+					<tr>
+						<td width="120px">Vai trò</td>
+						<td>
+							<input type="radio" name="role" value="sv" checked>
+							Sinh viên
+							<input type="radio" name="role" value="gv">
+							Giảng viên
+							<input type="radio" name="role" value="admin">
+							Quản trị viên
+						</td>
+					</tr>
+					<tr>
+						<td colspan="2" align="center">
+							<input type="submit" name="login" value="Đăng nhập">
+							<input type="reset" name="reset" value="Nhập lại">
+						</td>
+					</tr>
+					<tr>
+						<td width="120px">Liên kết đến</td>
+						<td>
+							<select name="lienket">
+								<option value="apd">
+									Trang chủ APD
+								</option>
+								<option value="apd-ts">Trang tuyển sinh APD</option>
+								<option value="email-mrthieu">
+									Email thầy Thiệu
+								</option>
+							</select>
+						</td>
+					</tr>
+					<tr>
+						<td width="120px">Ghi chú</td>
+						<td>
+							<textarea name="ghichu" rows="5"></textarea>
+						</td>
+					</tr>
+				</table>
+				
+			</form>
+		</p>
+		
+		
+		<hr>
+		<br><br><br>
+	</body>
+</html>

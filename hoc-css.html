@@ -1,0 +1,33 @@
+<html>
+	<head>
+		<title>Học CSS</title>
+		<!--Đây là External Style: khai báo css trong một file css ở bên ngoài-->
+		<link rel="stylesheet" type="text/css" href="mystyle.css">
+		
+		<!--Đây là Internal Style: khai báo css trong thẻ head-->
+		<style type="text/css">
+			i {
+				color:blue;   /*Thẻ i có màu xanh*/
+			}
+			h1 {
+				background-color: yellow;   /*Thẻ h1 có màu nền là màu vàng*/
+			}
+		</style>
+	</head>
+	<body>
+		<h1>Học CSS</h1>
+		<p class="loai1">
+			<!--Đây là Inline Style: khai báo css trong thẻ-->
+			<b style="color:red; font-style:italic;">	
+				Chữ này đỏ đậm nghiêng
+			</b>
+		<p>
+		<p class="loai2">
+			<i>Chữ này xanh nghiêng</i>
+		</p>
+		<p class="loai2" id="doan2">
+			<i>Chữ này xanh nghiêng, chữ to</i>
+		</p>
+		
+	</body>
+</html>
